@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/talaatmohamed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="[https://YOUR_PORTFOLIO_URL](https://talaatdev18.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://talaatdev18.vercel.app"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge" alt="Portfolio"></a>
   <a href="mailto:talaatmohamed2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
