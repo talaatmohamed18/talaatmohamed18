@@ -12,13 +12,13 @@
   <a href="mailto:talaatmohamed2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-**a Mobile Developer** with +2 years of practical experience building native and cross-platform apps: Android (Kotlin, Jetpack Compose), Flutter/Dart and React Native. MVVM & Clean Architecture. REST APIs, Firebase. a11y minded. Scrum & Agile inspired.
+**a Mobile Developer** with +2 years of practical experience building native and cross-platform apps: Android (Kotlin, Jetpack Compose), Flutter/Dart and React Native. MVVM & Clean Architecture. REST APIs, Firebase.
 
 <h2 align="center">About me 😇</h2>
 
 <p align="center"><b>Timezone: YOUR_CONTINENT/YOUR_CITY (YOUR_TZ)</b></p>
 
-In my latest project, I created **[YOUR_APP_NAME](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1)**, a mobile app that helps YOUR_TARGET_USERS to YOUR_MAIN_BENEFIT. I created this project to participate in YOUR_HACKATHON_OR_REASON. 🏆 This project was YOUR_RESULT. 🥳
+In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other. I created this project to participate in YOUR_HACKATHON_OR_REASON. 🏆 This project was YOUR_RESULT. 🥳
 
 💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
 👀 I’m currently learning ... Kotlin Multiplatform and SwiftUI<br>
