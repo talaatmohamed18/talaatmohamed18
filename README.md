@@ -4,14 +4,12 @@
   2. Search for "YOUR_" and replace every placeholder, then rewrite the sample text so it sounds like you
 -->
 
-<h1 align="center">Hi there, I’m YOUR_NAME 👋</h1>
+<h1 align="center">Hi there, I’m Talaat 👋</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://medium.com/@YOUR_MEDIUM_USERNAME"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://x.com/YOUR_X_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/talaatmohamed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="[https://YOUR_PORTFOLIO_URL](https://talaatdev18.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge" alt="Portfolio"></a>
+  <a href="mailto:talaatmohamed2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 **Enthusiastic Mobile Developer** with YOUR_NUMBER years of practical experience building native and cross-platform apps: Android (Kotlin, Jetpack Compose), iOS (Swift, SwiftUI), Flutter/Dart and React Native. MVVM & Clean Architecture. REST APIs, Firebase, CI/CD. a11y minded. Scrum & Agile inspired.
