@@ -1,16 +1,74 @@
-## Hi there 👋
-
 <!--
-**talaatmohamed18/talaatmohamed18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  GitHub profile README for a mobile developer.
+  1. Create a PUBLIC repo named exactly like your GitHub username and save this file there as README.md
+  2. Search for "YOUR_" and replace every placeholder, then rewrite the sample text so it sounds like you
 -->
+
+<h1 align="center">Hi there, I’m YOUR_NAME 👋</h1>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://medium.com/@YOUR_MEDIUM_USERNAME"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://x.com/YOUR_X_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+**Enthusiastic Mobile Developer** with YOUR_NUMBER years of practical experience building native and cross-platform apps: Android (Kotlin, Jetpack Compose), iOS (Swift, SwiftUI), Flutter/Dart and React Native. MVVM & Clean Architecture. REST APIs, Firebase, CI/CD. a11y minded. Scrum & Agile inspired.
+
+<h2 align="center">About me 😇</h2>
+
+<p align="center"><b>Timezone: YOUR_CONTINENT/YOUR_CITY (YOUR_TZ)</b></p>
+
+In my latest project, I created **[YOUR_APP_NAME](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1)**, a mobile app that helps YOUR_TARGET_USERS to YOUR_MAIN_BENEFIT. I created this project to participate in YOUR_HACKATHON_OR_REASON. 🏆 This project was YOUR_RESULT. 🥳
+
+💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
+👀 I’m currently learning ... Kotlin Multiplatform and SwiftUI<br>
+🙋 I’m looking to collaborate with ... someone who is interested in open source, accessibility or helping people<br>
+😵 I’m looking for help with ... CI/CD and app store release automation<br>
+💬 Ask me about anything related to ... Android, iOS, Flutter or mobile UX<br>
+👻 Fun fact: ... YOUR_FUN_FACT
+
+<h3 align="center">Languages and Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,swift,flutter,dart,react,ts,firebase,git,github,githubactions,figma&perline=7" alt="Kotlin, Java, Android Studio, Gradle, Swift, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, GitHub Actions, Figma">
+</p>
+
+<p align="center"><em>🤝 I love connecting with different people, so if you want to say hi, I’ll be happy to meet you! 😊</em></p>
+
+<h2 align="center">My favorite projects 💻</h2>
+
+<!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="YOUR_REPO_1 preview"></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+2+preview" width="49%" alt="YOUR_REPO_2 preview"></a>
+  <br>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_1&theme=tokyonight" width="49%" alt="YOUR_REPO_1 repository"></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_2&theme=tokyonight" width="49%" alt="YOUR_REPO_2 repository"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_3"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+3+preview" width="49%" alt="YOUR_REPO_3 preview"></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_4"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+4+preview" width="49%" alt="YOUR_REPO_4 preview"></a>
+  <br>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_3&theme=tokyonight" width="49%" alt="YOUR_REPO_3 repository"></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_4&theme=tokyonight" width="49%" alt="YOUR_REPO_4 repository"></a>
+</p>
+
+---
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" alt="Most used languages">
+</p>
+
+---
+
+### 📕 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [Structuring an Android app with MVVM and Clean Architecture](https://medium.com/@YOUR_MEDIUM_USERNAME)
+- [Getting started with Jetpack Compose](https://medium.com/@YOUR_MEDIUM_USERNAME)
+- [Flutter vs React Native: what I learned from shipping both](https://medium.com/@YOUR_MEDIUM_USERNAME)
+<!-- BLOG-POST-LIST:END -->
