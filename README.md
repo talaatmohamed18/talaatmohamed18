@@ -43,16 +43,16 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 
 <!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
 <p align="center">
-  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="https://github.com/talaatmohamed18/chat_app"></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+2+preview" width="49%" alt="YOUR_REPO_2 preview"></a>
+  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="chatapp preview"></a>
+  <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" width="49%" alt="streamify preview"></a>
   <br>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_1&theme=tokyonight" width="49%" alt="YOUR_REPO_1 repository"></a>
-  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="49%" alt="Smart Parking App"></a>
+  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=chat_app&theme=tokyonight" width="49%" alt="Chat-app"></a>
+  <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Streamify&theme=tokyonight" width="49%" alt="Streamify"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="49%" alt="tradlyapp preview"></a>
-  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="49%" alt="YOUR_REPO_4 preview"></a>
+  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="49%" alt="smartparking preview"></a>
   <br>
   <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=TradlyApp&theme=tokyonight" width="49%" alt="TradlyApp"></a>
   <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Graduation-Project-Smart-Parking-App&theme=tokyonight" width="49%" alt="Graduation-Project-Smart-Parking-App"></a>
