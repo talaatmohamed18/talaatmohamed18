@@ -37,9 +37,13 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 
 <h2 align="center">My favorite projects 💻</h2>
 
+
+
+
+
 <!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="YOUR_REPO_1 preview"></a>
+  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="https://github.com/talaatmohamed18/chat_app"></a>
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+2+preview" width="49%" alt="YOUR_REPO_2 preview"></a>
   <br>
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_1&theme=tokyonight" width="49%" alt="YOUR_REPO_1 repository"></a>
