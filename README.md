@@ -18,7 +18,7 @@
 
 <p align="center"><b>Timezone: YOUR_CONTINENT/YOUR_CITY (YOUR_TZ)</b></p>
 
-In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other. I created this project to participate in YOUR_HACKATHON_OR_REASON. 🏆 This project was YOUR_RESULT. 🥳
+In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other.
 
 💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
 👀 I’m currently learning ... Kotlin Multiplatform and SwiftUI<br>
