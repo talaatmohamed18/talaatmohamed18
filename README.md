@@ -51,8 +51,10 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 </p>
 
 <p align="center">
-  <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="49%" alt="YOUR_REPO_3 preview"></a>
+  <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="49%" alt="tradlyapp preview"></a>
+  
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_4"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+4+preview" width="49%" alt="YOUR_REPO_4 preview"></a>
+  
   <br>
   <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=TradlyApp&theme=tokyonight" width="49%" alt="https://github.com/talaatmohamed18/TradlyApp"></a>
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_4&theme=tokyonight" width="49%" alt="YOUR_REPO_4 repository"></a>
