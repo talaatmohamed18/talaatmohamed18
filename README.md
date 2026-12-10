@@ -43,7 +43,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+2+preview" width="49%" alt="YOUR_REPO_2 preview"></a>
   <br>
   <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_1&theme=tokyonight" width="49%" alt="YOUR_REPO_1 repository"></a>
-  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_REPO_2&theme=tokyonight" width="49%" alt="YOUR_REPO_2 repository"></a>
+  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="49%" alt="Smart Parking App"></a>
 </p>
 
 <p align="center">
