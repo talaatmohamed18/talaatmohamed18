@@ -35,7 +35,6 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 
 <p align="center"><em>🤝 I love connecting with different people, so if you want to say hi, I’ll be happy to meet you! 😊</em></p>
 <br>
-<br>
 <h2 align="center">My projects 💻</h2>
 
 <!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
