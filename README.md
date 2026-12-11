@@ -87,4 +87,4 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <!-- - [Structuring an Android app with MVVM and Clean Architecture](https://medium.com/@YOUR_MEDIUM_USERNAME)
 - [Getting started with Jetpack Compose](https://medium.com/@YOUR_MEDIUM_USERNAME)
 - [Flutter vs React Native: what I learned from shipping both](https://medium.com/@YOUR_MEDIUM_USERNAME)
-<!-- BLOG-POST-LIST:END --> -->
+<!-- BLOG-POST-LIST:END -->
