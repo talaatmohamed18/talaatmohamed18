@@ -92,7 +92,9 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
     </td>
   </tr>
 </table>
+
 ---
+
 <!-- # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=talaatmohamed18&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/> -->
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=talaatmohamed18&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
