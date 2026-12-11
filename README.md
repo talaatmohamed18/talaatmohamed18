@@ -46,8 +46,8 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
   <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="chatapp preview"></a>
   <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" width="49%" alt="streamify preview"></a>
   <br>
-  <a align="center" href="https://github.com/talaatmohamed18/chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=chat_app&theme=tokyonight" width="49%" alt="Chat-app"></a>
-  <a align="center" href="https://github.com/talaatmohamed18/Streamify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Streamify&theme=tokyonight" width="49%" alt="Streamify"></a>
+  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=chat_app&theme=tokyonight" width="49%" alt="Chat-app"></a>
+  <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Streamify&theme=tokyonight" width="49%" alt="Streamify"></a>
 </p>
 
 <p align="center">
