@@ -16,7 +16,7 @@
 
 <h2 align="center">About me 😇</h2>
 
-<p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p>
+<!-- <p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p> -->
 
 Flutter Developer specializing in mobile app development for Android and iOS using Flutter and Dart. Strong
 understanding of Clean Architecture, MVVM, SOLID principles, and state management solutions. Experienced in
