@@ -16,7 +16,7 @@
 
 <h2 align="center">About me 😇</h2>
 
-<p align="center"><b>Timezone: YOUR_CONTINENT/YOUR_CITY (YOUR_TZ)</b></p>
+<p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p>
 
 In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other.
 
@@ -30,7 +30,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <h3 align="center">Languages and Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,swift,flutter,dart,react,ts,firebase,git,github,githubactions,figma&perline=7" alt="Kotlin, Java, Android Studio, Gradle, Swift, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, GitHub Actions, Figma">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,flutter,dart,react,ts,firebase,git,github,figma&perline=7" alt="Kotlin, Java, Android Studio, Gradle, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, Figma">
 </p>
 
 <p align="center"><em>🤝 I love connecting with different people, so if you want to say hi, I’ll be happy to meet you! 😊</em></p>
