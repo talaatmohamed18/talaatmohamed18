@@ -77,21 +77,14 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 
 ---
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=talaatmohamed18&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=talaatmohamed18&layout=compact&theme=radical" alt="Most used languages">
-</p>
-
----
-
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=talaatmohamed18&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=talaatmohamed18&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 📕 Latest Blog Posts
+<!-- ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Structuring an Android app with MVVM and Clean Architecture](https://medium.com/@YOUR_MEDIUM_USERNAME)
+<!-- - [Structuring an Android app with MVVM and Clean Architecture](https://medium.com/@YOUR_MEDIUM_USERNAME)
 - [Getting started with Jetpack Compose](https://medium.com/@YOUR_MEDIUM_USERNAME)
 - [Flutter vs React Native: what I learned from shipping both](https://medium.com/@YOUR_MEDIUM_USERNAME)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:END --> -->
