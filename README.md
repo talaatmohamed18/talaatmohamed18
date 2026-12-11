@@ -69,8 +69,8 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 ---
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" alt="Most used languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=talaatmohamed18&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=talaatmohamed18&layout=compact&theme=radical" alt="Most used languages">
 </p>
 
 ---
