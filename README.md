@@ -42,39 +42,56 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <br>
 <h2 align="center">My projects 💻</h2>
 
-<!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
-<p align="center">
-  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" width="49%" alt="chatapp preview"></a>
-  <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" width="49%" alt="streamify preview"></a>
-  <br>
-  <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=chat_app&theme=tokyonight" width="49%" alt="Chat-app"></a>
-  <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Streamify&theme=tokyonight" width="49%" alt="Streamify"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="49%" alt="tradlyapp preview"></a>
-  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="49%" alt="smartparking preview"></a>
-  <br>
-  <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=TradlyApp&theme=tokyonight" width="49%" alt="TradlyApp"></a>
-  <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=Graduation-Project-Smart-Parking-App&theme=tokyonight" width="49%" alt="Graduation-Project-Smart-Parking-App"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Profile+Card" width="49%" alt="profilecard preview"></a>
-  <a href="https://github.com/talaatmohamed18/meal_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Meal+App" width="49%" alt="meal preview"></a>
-  <br>
-  <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Profile Card"></a>
-  <a href="https://github.com/talaatmohamed18/meal_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Meal App"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Stop+Watch+App" width="49%" alt="stopwatch preview"></a>
-  <a href="https://github.com/talaatmohamed18/YOUR-REPO"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Comming+Repo" width="49%" alt="comming preview"></a>
-  <br>
-  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=stopwatch&theme=tokyonight" width="49%" alt="Stop Watch"></a>
-  <a href="https://github.com/talaatmohamed18/YOUR-REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Comming Soon"></a>
-</p>
-
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" width="100%" alt="Chat App preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/chat_app"><b>Chat App</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" width="100%" alt="Streamify preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/Streamify"><b>Streamify</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="100%" alt="TradlyApp preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/TradlyApp"><b>TradlyApp</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="100%" alt="Smart Parking preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><b>Smart Parking App</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Profile+Card" width="100%" alt="Profile Card preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/profile-card"><b>Profile Card</b></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/meal_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Meal+App" width="100%" alt="Meal App preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/meal_app"><b>Meal App</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Stop+Watch+App" width="100%" alt="Stopwatch preview"></a>
+      <br>
+      <a href="https://github.com/talaatmohamed18/stopwatch"><b>Stopwatch</b></a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Coming+Soon" width="100%" alt="Coming soon">
+      <br>
+      <b>Coming soon</b>
+    </td>
+  </tr>
+</table>
 ---
 <!-- # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=talaatmohamed18&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/> -->
