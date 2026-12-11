@@ -17,17 +17,18 @@
 <h2 align="center">About me 😇</h2>
 
 <p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p>
+
 Flutter Developer specializing in mobile app development for Android and iOS using Flutter and Dart. Strong
 understanding of Clean Architecture, MVVM, SOLID principles, and state management solutions. Experienced in
 integrating REST APIs, Firebase services, Google Maps and payment gateways. Passionate about software engineering
 best practices, mobile application architecture, and continuous learning, with a career objective of growing into a
 Software Engineer specializing in high-performance mobile and Android development.
+
 In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other.
 
 💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
-👀 I’m currently learning ... Kotlin Multiplatform and SwiftUI<br>
+👀 I’m currently learning ... Kotlin Multiplatform and React Native<br>
 🙋 I’m looking to collaborate with ... someone who is interested in open source, accessibility or helping people<br>
-😵 I’m looking for help with ... CI/CD and app store release automation<br>
 💬 Ask me about anything related to ... Android, iOS, Flutter or mobile UX<br>
 👻 Fun fact: ... YOUR_FUN_FACT
 
@@ -64,6 +65,14 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
   <br>
   <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Profile Card"></a>
   <a href="https://github.com/talaatmohamed18/meal_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Meal App"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Stop+Watch+ App" width="49%" alt="stopwatch preview"></a>
+  <a href="https://github.com/talaatmohamed18/YOUR-REPO"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Comming+Repo" width="49%" alt="comming preview"></a>
+  <br>
+  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=stopwatch&theme=tokyonight" width="49%" alt="Stop Watch"></a>
+  <a href="https://github.com/talaatmohamed18/YOUR-REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="Comming Soon"></a>
 </p>
 
 ---
