@@ -30,7 +30,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <h3 align="center">Languages and Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,flutter,dart,react,ts,firebase,git,github,figma&perline=5" alt="Kotlin, Java, Android Studio, Gradle, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, Figma">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,flutter,dart,react,ts,firebase,git,github,figma&perline=6" alt="Kotlin, Java, Android Studio, Gradle, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, Figma">
 </p>
 
 <p align="center"><em>🤝 I love connecting with different people, so if you want to say hi, I’ll be happy to meet you! 😊</em></p>
