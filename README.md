@@ -30,16 +30,12 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <h3 align="center">Languages and Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,flutter,dart,react,ts,firebase,git,github,figma&perline=7" alt="Kotlin, Java, Android Studio, Gradle, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, Figma">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,flutter,dart,react,ts,firebase,git,github,figma&perline=5" alt="Kotlin, Java, Android Studio, Gradle, Flutter, Dart, React Native, TypeScript, Firebase, Git, GitHub, Figma">
 </p>
 
 <p align="center"><em>🤝 I love connecting with different people, so if you want to say hi, I’ll be happy to meet you! 😊</em></p>
 
-<h2 align="center">My favorite projects 💻</h2>
-
-
-
-
+<h2 align="center">My projects 💻</h2>
 
 <!-- Tip: use 16:9 banners with phone mockups as previews, e.g. ./assets/project-1.png -->
 <p align="center">
