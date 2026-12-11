@@ -59,7 +59,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 </p>
 
 <p align="center">
-  <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="49%" alt="profilecard preview"></a>
+  <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Project+1+preview" width="49%" alt="profilecard preview"></a>
   <a href="https://github.com/talaatmohamed18/repo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=YOUR_REPO&theme=tokyonight" width="49%" alt="smartparking preview"></a>
   <br>
   <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=TradlyApp&theme=tokyonight" width="49%" alt="Profile Card"></a>
