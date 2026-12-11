@@ -68,7 +68,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 </p>
 
 <p align="center">
-  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Stop+Watch+ App" width="49%" alt="stopwatch preview"></a>
+  <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Stop+Watch+App" width="49%" alt="stopwatch preview"></a>
   <a href="https://github.com/talaatmohamed18/YOUR-REPO"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Comming+Repo" width="49%" alt="comming preview"></a>
   <br>
   <a href="https://github.com/talaatmohamed18/stopwatch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=talaatmohamed18&repo=stopwatch&theme=tokyonight" width="49%" alt="Stop Watch"></a>
