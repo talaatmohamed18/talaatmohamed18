@@ -17,7 +17,11 @@
 <h2 align="center">About me 😇</h2>
 
 <p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p>
-
+Flutter Developer specializing in mobile app development for Android and iOS using Flutter and Dart. Strong
+understanding of Clean Architecture, MVVM, SOLID principles, and state management solutions. Experienced in
+integrating REST APIs, Firebase services, Google Maps and payment gateways. Passionate about software engineering
+best practices, mobile application architecture, and continuous learning, with a career objective of growing into a
+Software Engineer specializing in high-performance mobile and Android development.
 In my latest project, I created **Chatting App (https://github.com/talaatmohamed18/chat_app)**, a mobile app that helps People to make chats with each other.
 
 💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
