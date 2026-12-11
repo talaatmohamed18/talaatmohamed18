@@ -29,7 +29,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 💪 I am currently working on adding offline support and automated tests to my mobile apps.<br>
 👀 I’m currently learning ... Kotlin Multiplatform and React Native<br>
 🙋 I’m looking to collaborate with ... someone who is interested in open source, accessibility or helping people<br>
-💬 Ask me about anything related to ... Android, iOS, Flutter or mobile UX<br>
+💬 Ask me about anything related to ... Android, Flutter or mobile UX<br>
 👻 Fun fact: ... YOUR_FUN_FACT
 
 <h3 align="center">Languages and Tools</h3>
