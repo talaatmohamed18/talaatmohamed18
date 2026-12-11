@@ -14,7 +14,7 @@
 
 **a Mobile Developer** with +2 years of practical experience building native and cross-platform apps: Android (Kotlin, Jetpack Compose), Flutter/Dart and React Native. MVVM & Clean Architecture. REST APIs, Firebase.
 
-<h2 align="center">About me 😇</h2>
+<h2 align="center">About me</h2>
 
 <!-- <p align="center"><b>Timezone: Egypt/Cairo (+2 GMT)</b></p> -->
 
