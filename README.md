@@ -45,9 +45,9 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Coming+Soon" width="100%" alt="Coming soon">
+      <a href="https://github.com/talaatmohamed18/mok_pos"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Mok+POS!" width="100%" alt="Mok POS preview"></a>
       <br>
-      <b>Coming soon</b>
+      <a href="https://github.com/talaatmohamed18/mok_pos"><b>Mok POS!</b></a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" width="100%" alt="Chat App preview"></a>
