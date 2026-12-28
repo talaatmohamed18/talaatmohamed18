@@ -45,6 +45,11 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
 <table align="center">
   <tr>
     <td align="center" width="50%">
+      <img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Coming+Soon" width="100%" alt="Coming soon">
+      <br>
+      <b>Coming soon</b>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" width="100%" alt="Chat App preview"></a>
       <br>
       <a href="https://github.com/talaatmohamed18/chat_app"><b>Chat App</b></a>
