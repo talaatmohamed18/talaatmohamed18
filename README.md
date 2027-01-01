@@ -57,10 +57,24 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
   </tr>
   
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/talaatmohamed18/Streamify"><img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" width="100%" alt="Streamify preview"></a>
-      <br>
-      <a href="https://github.com/talaatmohamed18/Streamify"><b>Streamify</b></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/talaatmohamed18/streamify">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74">
+          <img src="https://github.com/user-attachments/assets/7027aac7-f5c1-4e39-a5c5-3e52c8befe74" alt="Streamify banner" width="100%">
+        </picture>
+      </a>
+      <blockquote>
+        <br>
+        <a href="https://github.com/talaatmohamed18/streamify"><b>Streamify</b></a>
+        <br><br>
+        Real-time live streaming mobile app built with Flutter, BLoC, and Stream Video SDK.
+        <br><br>
+      </blockquote>
+      <p align="center">
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🔵 Sream SDK</sub>
+        <br><br>
+      </p>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="100%" alt="TradlyApp preview"></a>
