@@ -49,10 +49,24 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
       <br>
       <a href="https://github.com/talaatmohamed18/mok_pos"><b>Mok POS!</b></a>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/talaatmohamed18/chat_app"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" width="100%" alt="Chat App preview"></a>
-      <br>
-      <a href="https://github.com/talaatmohamed18/chat_app"><b>Chat App</b></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/talaatmohamed18/chat_app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App">
+          <img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Chat+App" alt="Chat App banner" width="100%">
+        </picture>
+      </a>
+      <blockquote>
+        <br>
+        <a href="https://github.com/talaatmohamed18/chat_app"><b>Chat App</b></a>
+        <br><br>
+        Cross-platform chat application developed with Flutter and Firebase.
+        <br><br>
+      </blockquote>
+      <p align="center">
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🟠 Firebase</sub>
+        <br><br>
+      </p>
     </td>
   </tr>
   
