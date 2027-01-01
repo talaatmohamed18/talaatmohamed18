@@ -86,7 +86,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br><br>
       </blockquote>
       <p align="center">
-        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🔵 Sream SDK</sub>
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; </sub>
         <br><br>
       </p>
     </td>
@@ -105,17 +105,31 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br><br>
       </blockquote>
       <p align="center">
-        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🔵 Sream SDK</sub>
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; </sub>
         <br><br>
       </p>
     </td>
   </tr>
   
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" width="100%" alt="Smart Parking preview"></a>
-      <br>
-      <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><b>Smart Parking App</b></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96">
+          <img src="https://github.com/user-attachments/assets/780f2d20-3c4b-4fef-b748-7417368e0e96" alt="SmartParkingApp banner" width="100%">
+        </picture>
+      </a>
+      <blockquote>
+        <br>
+        <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><b>Smart Parking App</b></a>
+        <br><br>
+        Full-Featured Shopping App.
+        <br><br>
+      </blockquote>
+      <p align="center">
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🟠 Firebase</sub>
+        <br><br>
+      </p>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/talaatmohamed18/profile-card"><img src="https://placehold.co/800x450/1a1b27/70a5fd?text=Profile+Card" width="100%" alt="Profile Card preview"></a>
