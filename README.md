@@ -123,7 +123,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br>
         <a href="https://github.com/talaatmohamed18/Graduation-Project-Smart-Parking-App"><b>Smart Parking App</b></a>
         <br><br>
-        Full-Featured Shopping App.
+        Flutter Parking Booking App.
         <br><br>
       </blockquote>
       <p align="center">
