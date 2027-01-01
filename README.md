@@ -76,10 +76,24 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br><br>
       </p>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/talaatmohamed18/TradlyApp"><img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" width="100%" alt="TradlyApp preview"></a>
-      <br>
-      <a href="https://github.com/talaatmohamed18/TradlyApp"><b>TradlyApp</b></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/talaatmohamed18/TradlyApp">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70">
+          <img src="https://github.com/user-attachments/assets/db7dc727-4cef-470b-8551-8fc8be38de70" alt="TradlyApp banner" width="100%">
+        </picture>
+      </a>
+      <blockquote>
+        <br>
+        <a href="https://github.com/talaatmohamed18/TradlyApp"><b>TradlyApp</b></a>
+        <br><br>
+        Real-time live streaming mobile app built with Flutter, BLoC, and Stream Video SDK.
+        <br><br>
+      </blockquote>
+      <p align="center">
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; 🔵 Sream SDK</sub>
+        <br><br>
+      </p>
     </td>
   </tr>
   
