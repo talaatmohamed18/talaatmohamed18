@@ -86,7 +86,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br><br>
       </blockquote>
       <p align="center">
-        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; </sub>
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp;</sub>
         <br><br>
       </p>
     </td>
@@ -105,7 +105,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br><br>
       </blockquote>
       <p align="center">
-        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp; </sub>
+        <sub>🔵 Dart &nbsp;•&nbsp; 🔵 Flutter &nbsp;•&nbsp;</sub>
         <br><br>
       </p>
     </td>
