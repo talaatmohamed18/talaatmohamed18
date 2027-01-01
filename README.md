@@ -68,7 +68,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br>
         <a href="https://github.com/talaatmohamed18/streamify"><b>Streamify</b></a>
         <br><br>
-        Real-time live streaming mobile app built with Flutter, BLoC, and Stream Video SDK.
+        Flutter-based live streaming mobile application for real-time video broadcasting and viewer interaction.
         <br><br>
       </blockquote>
       <p align="center">
@@ -87,7 +87,7 @@ In my latest project, I created **Chatting App (https://github.com/talaatmohamed
         <br>
         <a href="https://github.com/talaatmohamed18/TradlyApp"><b>TradlyApp</b></a>
         <br><br>
-        Real-time live streaming mobile app built with Flutter, BLoC, and Stream Video SDK.
+        Full-Featured Shopping App.
         <br><br>
       </blockquote>
       <p align="center">
